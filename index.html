@@ -115,11 +115,12 @@ header .btn{min-height:40px;padding:0 18px;font-size:14px}
 @media(max-width:860px){.director .wrap{grid-template-columns:1fr}.director img{max-width:420px}.cols{grid-template-columns:1fr}}
 
 /* equipo */
-.team img{width:100%;aspect-ratio:21/9;object-fit:cover;margin-top:36px}
+.team img{width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;margin-top:36px}
 .people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:30px}
 .people div{border-top:2px solid var(--wine);padding-top:16px}
 .people h3{font-size:22px}
 .people p{color:var(--wine);font-weight:600;font-size:15px;margin-top:4px}
+.people p.bio{color:inherit;font-weight:400;font-size:16px;line-height:1.55;margin-top:10px;opacity:.85}
 .allies{margin-top:44px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .allies span{border:1px solid #CDBFAB;border-radius:999px;padding:7px 16px;font-size:15px;background:#fff}
 .allies strong{margin-right:8px;font-weight:600}
@@ -257,10 +258,10 @@ footer img{height:28px;width:auto}
 
 <section class="director band" id="direccion" aria-labelledby="t-dir">
 <div class="wrap">
-<img src="img/retrato.jpg" alt="María Camila Ángel Díaz, directora jurídica de NOVUS" width="800" height="800">
+<img src="img/retrato.jpg" alt="María Camila Ángel, directora jurídica de NOVUS" width="800" height="800">
 <div>
 <p class="kick">Dirección jurídica</p>
-<h2 id="t-dir">María Camila <em>Ángel Díaz</em></h2>
+<h2 id="t-dir">María Camila <em>Ángel</em></h2>
 <p class="role">Directora jurídica y fundadora</p>
 <div class="stats">
 <div><b>~10</b><span>años en asesoría empresarial y litigio</span></div>
@@ -295,9 +296,9 @@ footer img{height:28px;width:auto}
 <h2 id="t-eq">Derecho y finanzas, <em>en la misma mesa.</em></h2>
 <img src="img/equipo.jpg" alt="Equipo de trabajo uniendo las manos sobre una mesa" width="1600" height="1066">
 <div class="people">
-<div><h3>María Camila Ángel Díaz</h3><p>Dirección jurídica</p></div>
-<div><h3>Arianna Gómez</h3><p>Finanzas y contabilidad</p></div>
-<div><h3>María Lambraño</h3><p>Abogada junior</p></div>
+<div><h3>María Camila Ángel</h3><p>Dirección jurídica</p><p class="bio">Abogada, especialista en Derecho y Empresa. Más de 5 años de experiencia en insolvencia empresarial. Liquidadora, categoría C.</p></div>
+<div><h3>Arianna Gómez</h3><p>Finanzas y contabilidad</p><p class="bio">Especialista en Gerencia Financiera. Doble titulación en Contaduría Pública y en Finanzas y Comercio Exterior, Universidad Sergio Arboleda. Más de 5 años de experiencia en insolvencia empresarial. Liquidadora, categoría C.</p></div>
+<div><h3>María Lambraño</h3><p>Abogada junior</p><p class="bio">Abogada titulada de la Universidad del Sinú. Dos años de experiencia en insolvencias.</p></div>
 </div>
 <div class="allies"><strong>Red de aliados, según cada caso:</strong><span>Contadores públicos</span><span>Expertos tributarios</span><span>Consultores financieros</span><span>Valoración y gestión de activos</span><span>Otros profesionales jurídicos y económicos</span></div>
 </div>
